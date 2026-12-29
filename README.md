@@ -214,5 +214,3 @@ This project is currently developed as a personal portfolio and learning project
 A formal open-source license can be added in a future release.
 
 ---
-
-\<p align="center">   \<strong>🌤️ Skyline Weather\</strong>   \<br/>   \<em>See Beyond the Forecast.\</em>   \<br/>\<br/>   Built with ❤️ using React and TypeScript. \</p>
