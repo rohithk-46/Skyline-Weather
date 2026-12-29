@@ -8,9 +8,19 @@ Skyline Weather aims to transform the traditional weather-checking experience in
 
 ---
 
+## 🌐 Live Demo
+
+**Explore Skyline Weather:** [https://skyline-weather-zeta.vercel.app/](https://skyline-weather-zeta.vercel.app/)
+
+**Source Code:** [GitHub Repository](https://github.com/rohithk-46/Skyline-Weather)
+
+**Deployment:** Vercel
+
+---
+
 ## ✨ Overview
 
-Skyline Weather is an advanced weather application built using modern web technologies. It combines elegant interface design with real-time weather information to deliver a seamless experience across desktop, tablet, and mobile devices.
+Skyline Weather is an advanced weather application built using modern web technologies. It combines elegant interface design with weather information to deliver a seamless experience across desktop, tablet, and mobile devices.
 
 The application features translucent glass surfaces, atmospheric gradients, smooth transitions, and weather-responsive visual environments.
 
@@ -49,24 +59,24 @@ The application features translucent glass surfaces, atmospheric gradients, smoo
 - Intelligent weather recommendations.
 - Smart weather alerts (planned).
 
-*Feature availability depends on the current development milestone.*
+*Note: Feature availability depends on the current development stage. Some capabilities may be planned or under development.*
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Technology     | Purpose                    |
-| -------------- | -------------------------- |
-| React          | Frontend framework         |
-| TypeScript     | Type safety                |
-| Vite           | Development and build tool |
-| Tailwind CSS   | Styling                    |
-| Framer Motion  | Animations                 |
-| Lucide React   | Icon library               |
-| React Router   | Application navigation     |
-| Open-Meteo API | Weather data               |
-| Leaflet        | Interactive maps           |
-| Recharts       | Weather charts             |
+| Technology | Purpose |
+|---|---|
+| React | Frontend framework |
+| TypeScript | Type safety |
+| Vite | Development and build tool |
+| Tailwind CSS | Styling |
+| Framer Motion | Animations |
+| Lucide React | Icon library |
+| React Router | Application navigation |
+| Open-Meteo API | Weather data |
+| Leaflet | Interactive maps |
+| Recharts | Weather charts |
 
 ---
 
@@ -180,7 +190,7 @@ Skyline Weather uses the Open-Meteo weather API as its planned primary weather d
 
 Official documentation:
 
-[https://open-meteo.com/en/docs](https://open-meteo.com/en/docs)
+[Open-Meteo API Documentation](https://open-meteo.com/en/docs)
 
 The application is designed to retrieve weather information, forecasts and environmental metrics through weather data services.
 
@@ -199,11 +209,23 @@ The primary goals of Skyline Weather are:
 
 ---
 
+## 🚀 Deployment
+
+Skyline Weather is deployed using Vercel.
+
+**Live Website:** [https://skyline-weather-zeta.vercel.app/](https://skyline-weather-zeta.vercel.app/)
+
+The project is connected to GitHub for version control and deployment updates.
+
+---
+
 ## 👨‍💻 Developer
 
 **Rohith K**
 
-GitHub: [@rohithk-46](https://github.com/rohithk-46)
+- GitHub: [@rohithk-46](https://github.com/rohithk-46)
+- Project Repository: [Skyline Weather](https://github.com/rohithk-46/Skyline-Weather)
+- Live Application: [Skyline Weather](https://skyline-weather-zeta.vercel.app/)
 
 ---
 
@@ -214,3 +236,9 @@ This project is currently developed as a personal portfolio and learning project
 A formal open-source license can be added in a future release.
 
 ---
+
+<p align="center">
+  Made with ❤️ by Rohith K
+  <br/>
+  <strong>Skyline Weather — See Beyond the Forecast.</strong>
+</p>
