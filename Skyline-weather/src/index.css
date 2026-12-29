@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+@custom-variant light (&:where([data-appearance="light"], [data-appearance="light"] *));
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --glass-bg: rgba(255, 255, 255, 0.11);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.16);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.065);
+  --glass-bg-hover: rgba(255, 255, 255, 0.14);
+  --glass-active-pill: rgba(255, 255, 255, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-border-subtle: rgba(255, 255, 255, 0.12);
+  --glass-border-strong: rgba(255, 255, 255, 0.34);
+  --glass-highlight: rgba(255, 255, 255, 0.32);
+  --glass-shadow: 0 20px 50px -20px rgba(3, 10, 24, 0.45), 0 4px 18px -6px rgba(3, 10, 24, 0.25);
+  --glass-shadow-sm: 0 10px 30px -14px rgba(3, 10, 24, 0.35);
+  --text-primary: rgba(255, 255, 255, 0.96);
+  --text-secondary: rgba(255, 255, 255, 0.74);
+  --text-tertiary: rgba(255, 255, 255, 0.54);
+  --hairline: rgba(255, 255, 255, 0.14);
+  --accent-precip: #7dd3fc;
+  --accent-warm: #fcd34d;
+  --accent-good: #6ee7b7;
+  --badge-warn-bg: rgba(251, 191, 36, 0.16);
+  --badge-warn-border: rgba(252, 211, 77, 0.38);
+  --badge-warn-text: #fef3c7;
+  --badge-good-bg: rgba(52, 211, 153, 0.16);
+  --badge-good-border: rgba(110, 231, 183, 0.34);
+  --badge-good-text: #d1fae5;
+  --badge-info-bg: rgba(56, 189, 248, 0.16);
+  --badge-info-border: rgba(125, 211, 252, 0.36);
+  --badge-info-text: #e0f2fe;
+  --badge-danger-bg: rgba(248, 113, 113, 0.18);
+  --badge-danger-border: rgba(252, 165, 165, 0.38);
+  --badge-danger-text: #fee2e2;
+  --skeleton-base: rgba(255, 255, 255, 0.08);
+  --skeleton-shine: rgba(255, 255, 255, 0.18);
+  --focus-ring: rgba(255, 255, 255, 0.65);
+}
+
+[data-appearance="light"] {
+  color-scheme: light;
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.74);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.38);
+  --glass-bg-hover: rgba(255, 255, 255, 0.72);
+  --glass-active-pill: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(255, 255, 255, 0.82);
+  --glass-border-subtle: rgba(15, 23, 42, 0.09);
+  --glass-border-strong: rgba(15, 23, 42, 0.18);
+  --glass-highlight: rgba(255, 255, 255, 0.96);
+  --glass-shadow: 0 20px 48px -22px rgba(15, 23, 42, 0.18), 0 4px 16px -8px rgba(15, 23, 42, 0.1);
+  --glass-shadow-sm: 0 10px 26px -14px rgba(15, 23, 42, 0.14);
+  --text-primary: rgba(12, 19, 34, 0.94);
+  --text-secondary: rgba(15, 23, 42, 0.72);
+  --text-tertiary: rgba(15, 23, 42, 0.52);
+  --hairline: rgba(15, 23, 42, 0.1);
+  --accent-precip: #0369a1;
+  --accent-warm: #b45309;
+  --accent-good: #047857;
+  --badge-warn-bg: rgba(217, 119, 6, 0.12);
+  --badge-warn-border: rgba(180, 83, 9, 0.28);
+  --badge-warn-text: #78350f;
+  --badge-good-bg: rgba(5, 150, 105, 0.12);
+  --badge-good-border: rgba(4, 120, 87, 0.26);
+  --badge-good-text: #064e3b;
+  --badge-info-bg: rgba(2, 132, 199, 0.12);
+  --badge-info-border: rgba(3, 105, 161, 0.26);
+  --badge-info-text: #0c4a6e;
+  --badge-danger-bg: rgba(220, 38, 38, 0.11);
+  --badge-danger-border: rgba(185, 28, 28, 0.26);
+  --badge-danger-text: #7f1d1d;
+  --skeleton-base: rgba(15, 23, 42, 0.08);
+  --skeleton-shine: rgba(255, 255, 255, 0.65);
+  --focus-ring: rgba(15, 23, 42, 0.45);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background-color: #0b1526;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  * {
+    border-color: var(--hairline);
+  }
+}
+
+/* Liquid Glass surface system */
+.liquid-glass {
+  position: relative;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+    var(--glass-shadow);
+  backdrop-filter: blur(28px) saturate(165%);
+  -webkit-backdrop-filter: blur(28px) saturate(165%);
+}
+
+.liquid-glass-elevated {
+  position: relative;
+  background: var(--glass-bg-elevated);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    inset 1px 0 0 rgba(255, 255, 255, 0.12),
+    var(--glass-shadow);
+  backdrop-filter: blur(34px) saturate(180%);
+  -webkit-backdrop-filter: blur(34px) saturate(180%);
+}
+
+.liquid-glass-subtle {
+  position: relative;
+  background: var(--glass-bg-subtle);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    var(--glass-shadow-sm);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+
+.liquid-glass-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(255, 255, 255, 0.03) 34%,
+    transparent 60%
+  );
+  opacity: 0.72;
+}
+
+.glass-pill-active {
+  background: var(--glass-active-pill);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    inset 0 1px 0 var(--glass-highlight),
+    0 6px 18px -10px rgba(3, 10, 24, 0.4);
+}
+
+/* Shimmer loader for upcoming async Open-Meteo states */
+@keyframes glass-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.glass-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--skeleton-base) 25%,
+    var(--skeleton-shine) 50%,
+    var(--skeleton-base) 75%
+  );
+  background-size: 200% 100%;
+  animation: glass-shimmer 1.8s ease-in-out infinite;
+}
+
+/* Custom sleek horizontal scrollbar for hourly strip */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.glass-scrollbar::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.glass-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.glass-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+}
+
+[data-appearance="light"] .glass-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.22);
+}
+
+/* Dynamic atmospheric keyframe animations */
+@keyframes cloud-drift {
+  0% {
+    transform: translate3d(-8%, 0, 0);
+  }
+  50% {
+    transform: translate3d(8%, 1.5%, 0);
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0);
+  }
+}
+
+@keyframes sun-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes rain-fall {
+  0% {
+    transform: translate3d(0, -18vh, 0) rotate(12deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(-8vw, 112vh, 0) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate3d(24px, 50vh, 0);
+  }
+  100% {
+    transform: translate3d(-12px, 110vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes lightning-flash {
+  0%,
+  92%,
+  100% {
+    opacity: 0;
+  }
+  93% {
+    opacity: 0.34;
+  }
+  94% {
+    opacity: 0.06;
+  }
+  95.2% {
+    opacity: 0.24;
+  }
+  96.5% {
+    opacity: 0;
+  }
+}
+
+.animate-cloud-drift {
+  animation: cloud-drift 28s ease-in-out infinite;
+}
+
+.animate-cloud-drift-slow {
+  animation: cloud-drift 42s ease-in-out infinite reverse;
+}
+
+.animate-sun-pulse {
+  animation: sun-pulse 9s ease-in-out infinite;
+}
+
+.animate-rain-fall {
+  animation: rain-fall linear infinite;
+}
+
+.animate-snow-fall {
+  animation: snow-fall linear infinite;
+}
+
+.animate-star-twinkle {
+  animation: star-twinkle ease-in-out infinite;
+}
+
+.animate-lightning-flash {
+  animation: lightning-flash 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cloud-drift,
+  .animate-cloud-drift-slow,
+  .animate-sun-pulse,
+  .animate-rain-fall,
+  .animate-snow-fall,
+  .animate-star-twinkle,
+  .animate-lightning-flash,
+  .glass-skeleton {
+    animation: none !important;
+  }
+}
